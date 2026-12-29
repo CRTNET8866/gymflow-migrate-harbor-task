@@ -1,0 +1,92 @@
+== flutter analyze ==
+Flutter assets will be downloaded from https://storage.googleapis.com. Make sure you trust this source!
+Analyzing app...                                                
+No issues found! (ran in 2.3s)
+== flutter test ==
+Flutter assets will be downloaded from https://storage.googleapis.com. Make sure you trust this source!
+00:00 +0: loading C:/Users/w/AppData/Local/Temp/mig_sim_ref/app/test/filter_test.dart
+00:00 +0: C:/Users/w/AppData/Local/Temp/mig_sim_ref/app/test/filter_test.dart: filter no arguments returns everything in order
+00:00 +1: C:/Users/w/AppData/Local/Temp/mig_sim_ref/app/test/filter_test.dart: filter tag alone is exact and case-sensitive
+00:00 +2: C:/Users/w/AppData/Local/Temp/mig_sim_ref/app/test/filter_test.dart: filter from only
+00:00 +3: C:/Users/w/AppData/Local/Temp/mig_sim_ref/app/test/filter_test.dart: filter to only
+00:00 +4: C:/Users/w/AppData/Local/Temp/mig_sim_ref/app/test/filter_test.dart: filter from and to are inclusive and ignore time of day
+00:00 +5: C:/Users/w/AppData/Local/Temp/mig_sim_ref/app/test/filter_test.dart: filter tag plus range
+00:00 +6: C:/Users/w/AppData/Local/Temp/mig_sim_ref/app/test/filter_test.dart: filter empty list gives empty result
+00:00 +7: C:/Users/w/AppData/Local/Temp/mig_sim_ref/app/test/home_screen_test.dart: HomeScreen lists seeded check-ins in the History tab
+00:00 +8: C:/Users/w/AppData/Local/Temp/mig_sim_ref/app/test/home_screen_test.dart: HomeScreen lists seeded check-ins in the History tab
+00:00 +9: C:/Users/w/AppData/Local/Temp/mig_sim_ref/app/test/home_screen_test.dart: HomeScreen lists seeded check-ins in the History tab
+00:00 +10: C:/Users/w/AppData/Local/Temp/mig_sim_ref/app/test/home_screen_test.dart: HomeScreen lists seeded check-ins in the History tab
+00:00 +11: C:/Users/w/AppData/Local/Temp/mig_sim_ref/app/test/home_screen_test.dart: HomeScreen lists seeded check-ins in the History tab
+00:00 +12: C:/Users/w/AppData/Local/Temp/mig_sim_ref/app/test/home_screen_test.dart: HomeScreen lists seeded check-ins in the History tab
+00:00 +13: C:/Users/w/AppData/Local/Temp/mig_sim_ref/app/test/home_screen_test.dart: HomeScreen lists seeded check-ins in the History tab
+00:00 +14: C:/Users/w/AppData/Local/Temp/mig_sim_ref/app/test/home_screen_test.dart: HomeScreen lists seeded check-ins in the History tab
+00:00 +15: C:/Users/w/AppData/Local/Temp/mig_sim_ref/app/test/home_screen_test.dart: HomeScreen lists seeded check-ins in the History tab
+00:00 +16: C:/Users/w/AppData/Local/Temp/mig_sim_ref/app/test/home_screen_test.dart: HomeScreen lists seeded check-ins in the History tab
+00:00 +17: C:/Users/w/AppData/Local/Temp/mig_sim_ref/app/test/home_screen_test.dart: HomeScreen lists seeded check-ins in the History tab
+00:00 +18: C:/Users/w/AppData/Local/Temp/mig_sim_ref/app/test/home_screen_test.dart: HomeScreen lists seeded check-ins in the History tab
+00:01 +19: C:/Users/w/AppData/Local/Temp/mig_sim_ref/app/test/home_screen_test.dart: HomeScreen lists seeded check-ins in the History tab
+00:01 +20: C:/Users/w/AppData/Local/Temp/mig_sim_ref/app/test/home_screen_test.dart: HomeScreen lists seeded check-ins in the History tab
+00:01 +21: C:/Users/w/AppData/Local/Temp/mig_sim_ref/app/test/home_screen_test.dart: HomeScreen lists seeded check-ins in the History tab
+00:01 +22: C:/Users/w/AppData/Local/Temp/mig_sim_ref/app/test/home_screen_test.dart: HomeScreen lists seeded check-ins in the History tab
+00:01 +23: C:/Users/w/AppData/Local/Temp/mig_sim_ref/app/test/home_screen_test.dart: HomeScreen lists seeded check-ins in the History tab
+00:01 +24: C:/Users/w/AppData/Local/Temp/mig_sim_ref/app/test/home_screen_test.dart: HomeScreen lists seeded check-ins in the History tab
+00:01 +25: C:/Users/w/AppData/Local/Temp/mig_sim_ref/app/test/home_screen_test.dart: HomeScreen lists seeded check-ins in the History tab
+00:01 +26: C:/Users/w/AppData/Local/Temp/mig_sim_ref/app/test/home_screen_test.dart: HomeScreen lists seeded check-ins in the History tab
+00:01 +27: C:/Users/w/AppData/Local/Temp/mig_sim_ref/app/test/home_screen_test.dart: HomeScreen lists seeded check-ins in the History tab
+00:01 +28: C:/Users/w/AppData/Local/Temp/mig_sim_ref/app/test/home_screen_test.dart: HomeScreen lists seeded check-ins in the History tab
+00:01 +29: C:/Users/w/AppData/Local/Temp/mig_sim_ref/app/test/home_screen_test.dart: HomeScreen lists seeded check-ins in the History tab
+00:01 +30: C:/Users/w/AppData/Local/Temp/mig_sim_ref/app/test/home_screen_test.dart: HomeScreen lists seeded check-ins in the History tab
+00:01 +31: C:/Users/w/AppData/Local/Temp/mig_sim_ref/app/test/home_screen_test.dart: HomeScreen lists seeded check-ins in the History tab
+00:01 +32: C:/Users/w/AppData/Local/Temp/mig_sim_ref/app/test/home_screen_test.dart: HomeScreen lists seeded check-ins in the History tab
+00:01 +33: C:/Users/w/AppData/Local/Temp/mig_sim_ref/app/test/home_screen_test.dart: HomeScreen lists seeded check-ins in the History tab
+00:01 +34: C:/Users/w/AppData/Local/Temp/mig_sim_ref/app/test/home_screen_test.dart: HomeScreen lists seeded check-ins in the History tab
+00:01 +35: C:/Users/w/AppData/Local/Temp/mig_sim_ref/app/test/home_screen_test.dart: HomeScreen lists seeded check-ins in the History tab
+00:01 +36: C:/Users/w/AppData/Local/Temp/mig_sim_ref/app/test/home_screen_test.dart: HomeScreen lists seeded check-ins in the History tab
+00:01 +37: C:/Users/w/AppData/Local/Temp/mig_sim_ref/app/test/home_screen_test.dart: HomeScreen lists seeded check-ins in the History tab
+00:01 +38: C:/Users/w/AppData/Local/Temp/mig_sim_ref/app/test/home_screen_test.dart: HomeScreen lists seeded check-ins in the History tab
+00:01 +39: C:/Users/w/AppData/Local/Temp/mig_sim_ref/app/test/home_screen_test.dart: HomeScreen lists seeded check-ins in the History tab
+00:01 +40: C:/Users/w/AppData/Local/Temp/mig_sim_ref/app/test/home_screen_test.dart: HomeScreen lists seeded check-ins in the History tab
+00:01 +41: C:/Users/w/AppData/Local/Temp/mig_sim_ref/app/test/home_screen_test.dart: Logging a new check-in updates the total
+00:01 +42: C:/Users/w/AppData/Local/Temp/mig_sim_ref/app/test/widget_test.dart: History tab filters by exact tag via chips
+00:01 +43: C:/Users/w/AppData/Local/Temp/mig_sim_ref/app/test/widget_test.dart: History tab filters by exact tag via chips
+00:01 +44: C:/Users/w/AppData/Local/Temp/mig_sim_ref/app/test/widget_test.dart: History tab filters by exact tag via chips
+00:01 +45: C:/Users/w/AppData/Local/Temp/mig_sim_ref/app/test/widget_test.dart: History tab filters by exact tag via chips
+00:01 +46: C:/Users/w/AppData/Local/Temp/mig_sim_ref/app/test/widget_test.dart: History tab filters by exact tag via chips
+00:01 +47: C:/Users/w/AppData/Local/Temp/mig_sim_ref/app/test/widget_test.dart: History tab filters by exact tag via chips
+00:01 +48: C:/Users/w/AppData/Local/Temp/mig_sim_ref/app/test/widget_test.dart: History tab filters by exact tag via chips
+00:01 +49: C:/Users/w/AppData/Local/Temp/mig_sim_ref/app/test/widget_test.dart: History tab filters by exact tag via chips
+00:01 +50: C:/Users/w/AppData/Local/Temp/mig_sim_ref/app/test/widget_test.dart: History tab filters by exact tag via chips
+00:01 +51: C:/Users/w/AppData/Local/Temp/mig_sim_ref/app/test/widget_test.dart: History tab filters by exact tag via chips
+00:01 +52: C:/Users/w/AppData/Local/Temp/mig_sim_ref/app/test/widget_test.dart: History tab filters by exact tag via chips
+00:01 +53: C:/Users/w/AppData/Local/Temp/mig_sim_ref/app/test/widget_test.dart: History tab filters by exact tag via chips
+00:01 +54: C:/Users/w/AppData/Local/Temp/mig_sim_ref/app/test/widget_test.dart: History tab filters by exact tag via chips
+00:01 +55: C:/Users/w/AppData/Local/Temp/mig_sim_ref/app/test/widget_test.dart: History tab filters by exact tag via chips
+00:01 +56: C:/Users/w/AppData/Local/Temp/mig_sim_ref/app/test/widget_test.dart: History tab filters by exact tag via chips
+00:01 +57: C:/Users/w/AppData/Local/Temp/mig_sim_ref/app/test/widget_test.dart: History tab filters by exact tag via chips
+00:01 +58: C:/Users/w/AppData/Local/Temp/mig_sim_ref/app/test/widget_test.dart: History tab filters by exact tag via chips
+00:01 +59: C:/Users/w/AppData/Local/Temp/mig_sim_ref/app/test/widget_test.dart: History tab filters by exact tag via chips
+00:01 +60: C:/Users/w/AppData/Local/Temp/mig_sim_ref/app/test/widget_test.dart: History tab filters by exact tag via chips
+00:01 +61: C:/Users/w/AppData/Local/Temp/mig_sim_ref/app/test/widget_test.dart: History tab filters by exact tag via chips
+00:01 +62: C:/Users/w/AppData/Local/Temp/mig_sim_ref/app/test/widget_test.dart: History tab filters by exact tag via chips
+00:01 +63: C:/Users/w/AppData/Local/Temp/mig_sim_ref/app/test/widget_test.dart: History tab filters by exact tag via chips
+00:01 +64: C:/Users/w/AppData/Local/Temp/mig_sim_ref/app/test/widget_test.dart: History tab filters by exact tag via chips
+00:01 +65: C:/Users/w/AppData/Local/Temp/mig_sim_ref/app/test/widget_test.dart: History tab filters by exact tag via chips
+00:01 +66: C:/Users/w/AppData/Local/Temp/mig_sim_ref/app/test/widget_test.dart: History tab filters by exact tag via chips
+00:01 +67: C:/Users/w/AppData/Local/Temp/mig_sim_ref/app/test/widget_test.dart: History tab filters by exact tag via chips
+00:01 +68: C:/Users/w/AppData/Local/Temp/mig_sim_ref/app/test/widget_test.dart: History tab filters by exact tag via chips
+00:02 +69: C:/Users/w/AppData/Local/Temp/mig_sim_ref/app/test/widget_test.dart: History tab filters by exact tag via chips
+00:02 +70: C:/Users/w/AppData/Local/Temp/mig_sim_ref/app/test/widget_test.dart: History tab filters by exact tag via chips
+00:02 +71: C:/Users/w/AppData/Local/Temp/mig_sim_ref/app/test/widget_test.dart: History tab filters by exact tag via chips
+00:02 +72: C:/Users/w/AppData/Local/Temp/mig_sim_ref/app/test/widget_test.dart: History tab filters by exact tag via chips
+00:02 +73: C:/Users/w/AppData/Local/Temp/mig_sim_ref/app/test/widget_test.dart: History tab filters by exact tag via chips
+00:02 +74: C:/Users/w/AppData/Local/Temp/mig_sim_ref/app/test/widget_test.dart: History tab filters by exact tag via chips
+00:02 +75: C:/Users/w/AppData/Local/Temp/mig_sim_ref/app/test/widget_test.dart: History tab filters by exact tag via chips
+00:02 +76: C:/Users/w/AppData/Local/Temp/mig_sim_ref/app/test/widget_test.dart: History tab filters by exact tag via chips
+00:02 +77: C:/Users/w/AppData/Local/Temp/mig_sim_ref/app/test/widget_test.dart: History tab filters by exact tag via chips
+00:02 +78: C:/Users/w/AppData/Local/Temp/mig_sim_ref/app/test/widget_test.dart: History tab filters by exact tag via chips
+00:02 +79: C:/Users/w/AppData/Local/Temp/mig_sim_ref/app/test/widget_test.dart: History tab filters by exact tag via chips
+00:02 +80: C:/Users/w/AppData/Local/Temp/mig_sim_ref/app/test/widget_test.dart: History tab filters by exact tag via chips
+00:02 +81: C:/Users/w/AppData/Local/Temp/mig_sim_ref/app/test/widget_test.dart: Undo button removes the last logged check-in and disables
+00:02 +82: C:/Users/w/AppData/Local/Temp/mig_sim_ref/app/test/widget_test.dart: Logging and undo work with a non-empty seeded store
+00:03 +83: All tests passed!
+analyze_rc=0 test_rc=0 fails=0 baseline_ok=1

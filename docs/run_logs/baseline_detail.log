@@ -1,0 +1,356 @@
+== flutter analyze ==
+Flutter assets will be downloaded from https://storage.googleapis.com. Make sure you trust this source!
+Analyzing app...                                                
+
+  error - Target of URI doesn't exist: 'package:gymflow/src/data/check_in_codec.dart' - test\_verify\migrate_codec_test.dart:4:8 - uri_does_not_exist
+  error - Undefined name 'CheckInCodec' - test\_verify\migrate_codec_test.dart:13:20 - undefined_identifier
+  error - Undefined name 'CheckInCodec' - test\_verify\migrate_codec_test.dart:27:20 - undefined_identifier
+  error - Undefined name 'CheckInCodec' - test\_verify\migrate_codec_test.dart:35:20 - undefined_identifier
+  error - Undefined name 'CheckInCodec' - test\_verify\migrate_codec_test.dart:45:30 - undefined_identifier
+  error - Undefined name 'CheckInCodec' - test\_verify\migrate_codec_test.dart:57:20 - undefined_identifier
+  error - Undefined name 'CheckInCodec' - test\_verify\migrate_codec_test.dart:57:40 - undefined_identifier
+  error - Undefined name 'CheckInCodec' - test\_verify\migrate_codec_test.dart:63:20 - undefined_identifier
+  error - Undefined name 'CheckInCodec' - test\_verify\migrate_codec_test.dart:63:40 - undefined_identifier
+  error - Undefined name 'CheckInCodec' - test\_verify\migrate_codec_test.dart:68:14 - undefined_identifier
+  error - Undefined name 'CheckInCodec' - test\_verify\migrate_codec_test.dart:69:14 - undefined_identifier
+  error - Undefined name 'CheckInCodec' - test\_verify\migrate_codec_test.dart:74:15 - undefined_identifier
+  error - The name 'CheckInFormatException' isn't a type, so it can't be used as a type argument - test\_verify\migrate_codec_test.dart:75:21 - non_type_as_type_argument
+  error - Undefined name 'CheckInCodec' - test\_verify\migrate_codec_test.dart:81:15 - undefined_identifier
+  error - The name 'CheckInFormatException' isn't a type, so it can't be used as a type argument - test\_verify\migrate_codec_test.dart:82:21 - non_type_as_type_argument
+  error - Undefined name 'CheckInCodec' - test\_verify\migrate_codec_test.dart:85:15 - undefined_identifier
+  error - The name 'CheckInFormatException' isn't a type, so it can't be used as a type argument - test\_verify\migrate_codec_test.dart:86:21 - non_type_as_type_argument
+  error - Undefined name 'CheckInCodec' - test\_verify\migrate_codec_test.dart:92:15 - undefined_identifier
+  error - The name 'CheckInFormatException' isn't a type, so it can't be used as a type argument - test\_verify\migrate_codec_test.dart:93:21 - non_type_as_type_argument
+  error - Undefined name 'CheckInCodec' - test\_verify\migrate_codec_test.dart:99:15 - undefined_identifier
+  error - The name 'CheckInFormatException' isn't a type, so it can't be used as a type argument - test\_verify\migrate_codec_test.dart:100:21 - non_type_as_type_argument
+  error - Undefined name 'CheckInCodec' - test\_verify\migrate_codec_test.dart:114:17 - undefined_identifier
+  error - The name 'CheckInFormatException' isn't a type, so it can't be used as a type argument - test\_verify\migrate_codec_test.dart:115:23 - non_type_as_type_argument
+  error - Undefined name 'CheckInCodec' - test\_verify\migrate_codec_test.dart:119:14 - undefined_identifier
+  error - Undefined name 'CheckInCodec' - test\_verify\migrate_codec_test.dart:125:17 - undefined_identifier
+  error - The name 'CheckInFormatException' isn't a type, so it can't be used as a type argument - test\_verify\migrate_codec_test.dart:128:23 - non_type_as_type_argument
+  error - Undefined name 'CheckInCodec' - test\_verify\migrate_codec_test.dart:137:17 - undefined_identifier
+  error - The name 'CheckInFormatException' isn't a type, so it can't be used as a type argument - test\_verify\migrate_codec_test.dart:140:23 - non_type_as_type_argument
+  error - Undefined name 'CheckInCodec' - test\_verify\migrate_codec_test.dart:155:17 - undefined_identifier
+  error - The name 'CheckInFormatException' isn't a type, so it can't be used as a type argument - test\_verify\migrate_codec_test.dart:156:23 - non_type_as_type_argument
+  error - Undefined name 'CheckInCodec' - test\_verify\migrate_codec_test.dart:165:15 - undefined_identifier
+  error - The name 'CheckInFormatException' isn't a type, so it can't be used as a type argument - test\_verify\migrate_codec_test.dart:166:21 - non_type_as_type_argument
+  error - Undefined name 'CheckInCodec' - test\_verify\migrate_codec_test.dart:172:15 - undefined_identifier
+  error - The name 'CheckInFormatException' isn't a type, so it can't be used as a type argument - test\_verify\migrate_codec_test.dart:173:21 - non_type_as_type_argument
+  error - Undefined name 'CheckInCodec' - test\_verify\migrate_codec_test.dart:180:20 - undefined_identifier
+  error - Undefined name 'CheckInCodec' - test\_verify\migrate_codec_test.dart:190:20 - undefined_identifier
+  error - Undefined name 'CheckInCodec' - test\_verify\migrate_codec_test.dart:204:17 - undefined_identifier
+  error - The name 'CheckInFormatException' isn't a type, so it can't be used as a type argument - test\_verify\migrate_codec_test.dart:205:23 - non_type_as_type_argument
+  error - Undefined name 'CheckInCodec' - test\_verify\migrate_codec_test.dart:213:15 - undefined_identifier
+  error - The name 'CheckInFormatException' isn't a type, so it can't be used as a type argument - test\_verify\migrate_codec_test.dart:214:21 - non_type_as_type_argument
+  error - Undefined name 'CheckInCodec' - test\_verify\migrate_codec_test.dart:217:15 - undefined_identifier
+  error - The name 'CheckInFormatException' isn't a type, so it can't be used as a type argument - test\_verify\migrate_codec_test.dart:218:21 - non_type_as_type_argument
+  error - Undefined name 'CheckInCodec' - test\_verify\migrate_codec_test.dart:224:15 - undefined_identifier
+  error - The name 'CheckInFormatException' isn't a type, so it can't be used as a type argument - test\_verify\migrate_codec_test.dart:225:21 - non_type_as_type_argument
+  error - Undefined name 'CheckInCodec' - test\_verify\migrate_codec_test.dart:228:15 - undefined_identifier
+  error - The name 'CheckInFormatException' isn't a type, so it can't be used as a type argument - test\_verify\migrate_codec_test.dart:229:21 - non_type_as_type_argument
+  error - Undefined name 'CheckInCodec' - test\_verify\migrate_codec_test.dart:232:15 - undefined_identifier
+  error - The name 'CheckInFormatException' isn't a type, so it can't be used as a type argument - test\_verify\migrate_codec_test.dart:233:21 - non_type_as_type_argument
+  error - Undefined name 'CheckInCodec' - test\_verify\migrate_codec_test.dart:239:15 - undefined_identifier
+  error - The name 'CheckInFormatException' isn't a type, so it can't be used as a type argument - test\_verify\migrate_codec_test.dart:240:21 - non_type_as_type_argument
+  error - Undefined name 'CheckInCodec' - test\_verify\migrate_codec_test.dart:246:20 - undefined_identifier
+  error - Undefined name 'CheckInCodec' - test\_verify\migrate_codec_test.dart:254:15 - undefined_identifier
+  error - The name 'CheckInFormatException' isn't a type, so it can't be used as a type argument - test\_verify\migrate_codec_test.dart:255:21 - non_type_as_type_argument
+  error - Undefined name 'CheckInCodec' - test\_verify\migrate_codec_test.dart:260:20 - undefined_identifier
+  error - Target of URI doesn't exist: 'package:gymflow/src/data/check_in_codec.dart' - test\_verify\migrate_store_test.dart:4:8 - uri_does_not_exist
+  error - The getter 'isLegacy' isn't defined for the type 'CheckInStore' - test\_verify\migrate_store_test.dart:36:20 - undefined_getter
+  error - The getter 'isLegacy' isn't defined for the type 'CheckInStore' - test\_verify\migrate_store_test.dart:51:20 - undefined_getter
+  error - The getter 'isLegacy' isn't defined for the type 'CheckInStore' - test\_verify\migrate_store_test.dart:55:50 - undefined_getter
+  error - The getter 'isLegacy' isn't defined for the type 'CheckInStore' - test\_verify\migrate_store_test.dart:56:83 - undefined_getter
+  error - The method 'migrate' isn't defined for the type 'CheckInStore' - test\_verify\migrate_store_test.dart:63:20 - undefined_method
+  error - The getter 'isLegacy' isn't defined for the type 'CheckInStore' - test\_verify\migrate_store_test.dart:66:20 - undefined_getter
+  error - The method 'migrate' isn't defined for the type 'CheckInStore' - test\_verify\migrate_store_test.dart:74:20 - undefined_method
+  error - The method 'migrate' isn't defined for the type 'CheckInStore' - test\_verify\migrate_store_test.dart:80:31 - undefined_method
+  error - The method 'migrate' isn't defined for the type 'CheckInStore' - test\_verify\migrate_store_test.dart:87:26 - undefined_method
+  error - The name 'CheckInFormatException' isn't a type, so it can't be used as a type argument - test\_verify\migrate_store_test.dart:87:49 - non_type_as_type_argument
+  error - The name 'CheckInFormatException' isn't a type, so it can't be used as a type argument - test\_verify\migrate_store_test.dart:93:57 - non_type_as_type_argument
+  error - The method 'migrate' isn't defined for the type 'CheckInStore' - test\_verify\migrate_store_test.dart:107:13 - undefined_method
+  error - The getter 'isLegacy' isn't defined for the type 'CheckInStore' - test\_verify\migrate_store_test.dart:110:20 - undefined_getter
+
+68 issues found. (ran in 2.0s)
+== flutter test ==
+Flutter assets will be downloaded from https://storage.googleapis.com. Make sure you trust this source!
+00:00 +0: loading C:/Users/w/AppData/Local/Temp/mig_sim_base/app/test/filter_test.dart
+00:00 +0: C:/Users/w/AppData/Local/Temp/mig_sim_base/app/test/filter_test.dart: filter no arguments returns everything in order
+00:00 +1: C:/Users/w/AppData/Local/Temp/mig_sim_base/app/test/filter_test.dart: filter tag alone is exact and case-sensitive
+00:00 +2: C:/Users/w/AppData/Local/Temp/mig_sim_base/app/test/filter_test.dart: filter from only
+00:00 +3: C:/Users/w/AppData/Local/Temp/mig_sim_base/app/test/filter_test.dart: filter to only
+00:00 +4: C:/Users/w/AppData/Local/Temp/mig_sim_base/app/test/filter_test.dart: filter from and to are inclusive and ignore time of day
+00:00 +5: C:/Users/w/AppData/Local/Temp/mig_sim_base/app/test/filter_test.dart: filter tag plus range
+00:00 +6: C:/Users/w/AppData/Local/Temp/mig_sim_base/app/test/filter_test.dart: filter empty list gives empty result
+00:00 +7: C:/Users/w/AppData/Local/Temp/mig_sim_base/app/test/home_screen_test.dart: HomeScreen lists seeded check-ins in the History tab
+00:00 +8: C:/Users/w/AppData/Local/Temp/mig_sim_base/app/test/home_screen_test.dart: HomeScreen lists seeded check-ins in the History tab
+00:00 +9: C:/Users/w/AppData/Local/Temp/mig_sim_base/app/test/home_screen_test.dart: HomeScreen lists seeded check-ins in the History tab
+00:00 +10: C:/Users/w/AppData/Local/Temp/mig_sim_base/app/test/home_screen_test.dart: HomeScreen lists seeded check-ins in the History tab
+00:00 +11: C:/Users/w/AppData/Local/Temp/mig_sim_base/app/test/home_screen_test.dart: HomeScreen lists seeded check-ins in the History tab
+00:00 +12: C:/Users/w/AppData/Local/Temp/mig_sim_base/app/test/home_screen_test.dart: HomeScreen lists seeded check-ins in the History tab
+00:00 +13: C:/Users/w/AppData/Local/Temp/mig_sim_base/app/test/home_screen_test.dart: HomeScreen lists seeded check-ins in the History tab
+00:00 +14: C:/Users/w/AppData/Local/Temp/mig_sim_base/app/test/home_screen_test.dart: HomeScreen lists seeded check-ins in the History tab
+00:00 +15: C:/Users/w/AppData/Local/Temp/mig_sim_base/app/test/home_screen_test.dart: HomeScreen lists seeded check-ins in the History tab
+00:00 +16: C:/Users/w/AppData/Local/Temp/mig_sim_base/app/test/home_screen_test.dart: HomeScreen lists seeded check-ins in the History tab
+00:00 +17: C:/Users/w/AppData/Local/Temp/mig_sim_base/app/test/home_screen_test.dart: HomeScreen lists seeded check-ins in the History tab
+00:00 +18: C:/Users/w/AppData/Local/Temp/mig_sim_base/app/test/home_screen_test.dart: HomeScreen lists seeded check-ins in the History tab
+00:01 +19: C:/Users/w/AppData/Local/Temp/mig_sim_base/app/test/home_screen_test.dart: HomeScreen lists seeded check-ins in the History tab
+00:01 +20: C:/Users/w/AppData/Local/Temp/mig_sim_base/app/test/home_screen_test.dart: HomeScreen lists seeded check-ins in the History tab
+00:01 +21: C:/Users/w/AppData/Local/Temp/mig_sim_base/app/test/home_screen_test.dart: HomeScreen lists seeded check-ins in the History tab
+00:01 +22: C:/Users/w/AppData/Local/Temp/mig_sim_base/app/test/home_screen_test.dart: HomeScreen lists seeded check-ins in the History tab
+00:01 +23: C:/Users/w/AppData/Local/Temp/mig_sim_base/app/test/home_screen_test.dart: HomeScreen lists seeded check-ins in the History tab
+00:01 +24: C:/Users/w/AppData/Local/Temp/mig_sim_base/app/test/home_screen_test.dart: HomeScreen lists seeded check-ins in the History tab
+00:01 +25: C:/Users/w/AppData/Local/Temp/mig_sim_base/app/test/home_screen_test.dart: HomeScreen lists seeded check-ins in the History tab
+00:01 +26: C:/Users/w/AppData/Local/Temp/mig_sim_base/app/test/home_screen_test.dart: HomeScreen lists seeded check-ins in the History tab
+00:01 +27: C:/Users/w/AppData/Local/Temp/mig_sim_base/app/test/home_screen_test.dart: HomeScreen lists seeded check-ins in the History tab
+00:01 +28: C:/Users/w/AppData/Local/Temp/mig_sim_base/app/test/home_screen_test.dart: HomeScreen lists seeded check-ins in the History tab
+00:01 +29: C:/Users/w/AppData/Local/Temp/mig_sim_base/app/test/home_screen_test.dart: HomeScreen lists seeded check-ins in the History tab
+00:01 +30: C:/Users/w/AppData/Local/Temp/mig_sim_base/app/test/home_screen_test.dart: HomeScreen lists seeded check-ins in the History tab
+00:01 +31: C:/Users/w/AppData/Local/Temp/mig_sim_base/app/test/home_screen_test.dart: HomeScreen lists seeded check-ins in the History tab
+00:01 +32: C:/Users/w/AppData/Local/Temp/mig_sim_base/app/test/home_screen_test.dart: HomeScreen lists seeded check-ins in the History tab
+00:01 +33: C:/Users/w/AppData/Local/Temp/mig_sim_base/app/test/home_screen_test.dart: HomeScreen lists seeded check-ins in the History tab
+00:01 +34: C:/Users/w/AppData/Local/Temp/mig_sim_base/app/test/home_screen_test.dart: HomeScreen lists seeded check-ins in the History tab
+00:01 +35: C:/Users/w/AppData/Local/Temp/mig_sim_base/app/test/home_screen_test.dart: HomeScreen lists seeded check-ins in the History tab
+00:01 +36: C:/Users/w/AppData/Local/Temp/mig_sim_base/app/test/home_screen_test.dart: HomeScreen lists seeded check-ins in the History tab
+test/_verify/migrate_codec_test.dart:4:8: Error: Error when reading 'lib/src/data/check_in_codec.dart': 系统找不到指定的文件。
+
+import 'package:gymflow/src/data/check_in_codec.dart';
+       ^
+test/_verify/migrate_codec_test.dart:13:20: Error: Undefined name 'CheckInCodec'.
+      final text = CheckInCodec.encode([
+                   ^^^^^^^^^^^^
+test/_verify/migrate_codec_test.dart:27:20: Error: Undefined name 'CheckInCodec'.
+      final text = CheckInCodec.encode([
+                   ^^^^^^^^^^^^
+test/_verify/migrate_codec_test.dart:35:20: Error: Undefined name 'CheckInCodec'.
+      final text = CheckInCodec.encode([
+                   ^^^^^^^^^^^^
+test/_verify/migrate_codec_test.dart:45:30: Error: Undefined name 'CheckInCodec'.
+      final raw = jsonDecode(CheckInCodec.encode(const [])) as Map<String, dynamic>;
+                             ^^^^^^^^^^^^
+test/_verify/migrate_codec_test.dart:57:40: Error: Undefined name 'CheckInCodec'.
+      final back = CheckInCodec.decode(CheckInCodec.encode(items));
+                                       ^^^^^^^^^^^^
+test/_verify/migrate_codec_test.dart:57:20: Error: Undefined name 'CheckInCodec'.
+      final back = CheckInCodec.decode(CheckInCodec.encode(items));
+                   ^^^^^^^^^^^^
+test/_verify/migrate_codec_test.dart:63:40: Error: Undefined name 'CheckInCodec'.
+      final back = CheckInCodec.decode(CheckInCodec.encode(items));
+                                       ^^^^^^^^^^^^
+test/_verify/migrate_codec_test.dart:63:20: Error: Undefined name 'CheckInCodec'.
+      final back = CheckInCodec.decode(CheckInCodec.encode(items));
+                   ^^^^^^^^^^^^
+test/_verify/migrate_codec_test.dart:68:14: Error: Undefined name 'CheckInCodec'.
+      expect(CheckInCodec.decode(''), isEmpty);
+             ^^^^^^^^^^^^
+test/_verify/migrate_codec_test.dart:69:14: Error: Undefined name 'CheckInCodec'.
+      expect(CheckInCodec.decode('   \n\t '), isEmpty);
+             ^^^^^^^^^^^^
+test/_verify/migrate_codec_test.dart:74:15: Error: Undefined name 'CheckInCodec'.
+        () => CheckInCodec.decode('{"version": 2, "items": []}'),
+              ^^^^^^^^^^^^
+test/_verify/migrate_codec_test.dart:75:21: Error: 'CheckInFormatException' isn't a type.
+        throwsA(isA<CheckInFormatException>()),
+                    ^^^^^^^^^^^^^^^^^^^^^^
+test/_verify/migrate_codec_test.dart:81:15: Error: Undefined name 'CheckInCodec'.
+        () => CheckInCodec.decode('{"items": []}'),
+              ^^^^^^^^^^^^
+test/_verify/migrate_codec_test.dart:82:21: Error: 'CheckInFormatException' isn't a type.
+        throwsA(isA<CheckInFormatException>()),
+                    ^^^^^^^^^^^^^^^^^^^^^^
+test/_verify/migrate_codec_test.dart:85:15: Error: Undefined name 'CheckInCodec'.
+        () => CheckInCodec.decode('{"version": "1", "items": []}'),
+              ^^^^^^^^^^^^
+test/_verify/migrate_codec_test.dart:86:21: Error: 'CheckInFormatException' isn't a type.
+        throwsA(isA<CheckInFormatException>()),
+                    ^^^^^^^^^^^^^^^^^^^^^^
+test/_verify/migrate_codec_test.dart:92:15: Error: Undefined name 'CheckInCodec'.
+        () => CheckInCodec.decode('{"version": 1, "items": {}}'),
+              ^^^^^^^^^^^^
+test/_verify/migrate_codec_test.dart:93:21: Error: 'CheckInFormatException' isn't a type.
+        throwsA(isA<CheckInFormatException>()),
+                    ^^^^^^^^^^^^^^^^^^^^^^
+test/_verify/migrate_codec_test.dart:99:15: Error: Undefined name 'CheckInCodec'.
+        () => CheckInCodec.decode('{"version": 1, "items": ["x"]}'),
+              ^^^^^^^^^^^^
+test/_verify/migrate_codec_test.dart:100:21: Error: 'CheckInFormatException' isn't a type.
+        throwsA(isA<CheckInFormatException>()),
+                    ^^^^^^^^^^^^^^^^^^^^^^
+test/_verify/migrate_codec_test.dart:114:17: Error: Undefined name 'CheckInCodec'.
+          () => CheckInCodec.decode('{"version": 1, "items": [$bad]}'),
+                ^^^^^^^^^^^^
+test/_verify/migrate_codec_test.dart:115:23: Error: 'CheckInFormatException' isn't a type.
+          throwsA(isA<CheckInFormatException>()),
+                      ^^^^^^^^^^^^^^^^^^^^^^
+test/_verify/migrate_codec_test.dart:119:14: Error: Undefined name 'CheckInCodec'.
+      expect(CheckInCodec.decode('{"version": 1, "items": [$good]}').single.id, 'a');
+             ^^^^^^^^^^^^
+test/_verify/migrate_codec_test.dart:125:17: Error: Undefined name 'CheckInCodec'.
+          () => CheckInCodec.decode(
+                ^^^^^^^^^^^^
+test/_verify/migrate_codec_test.dart:128:23: Error: 'CheckInFormatException' isn't a type.
+          throwsA(isA<CheckInFormatException>()),
+                      ^^^^^^^^^^^^^^^^^^^^^^
+test/_verify/migrate_codec_test.dart:137:17: Error: Undefined name 'CheckInCodec'.
+          () => CheckInCodec.decode(
+                ^^^^^^^^^^^^
+test/_verify/migrate_codec_test.dart:140:23: Error: 'CheckInFormatException' isn't a type.
+          throwsA(isA<CheckInFormatException>()),
+                      ^^^^^^^^^^^^^^^^^^^^^^
+test/_verify/migrate_codec_test.dart:155:17: Error: Undefined name 'CheckInCodec'.
+          () => CheckInCodec.decode('{"version": 1, "items": [${jsonEncode(entry)}]}'),
+                ^^^^^^^^^^^^
+test/_verify/migrate_codec_test.dart:156:23: Error: 'CheckInFormatException' isn't a type.
+          throwsA(isA<CheckInFormatException>()),
+                      ^^^^^^^^^^^^^^^^^^^^^^
+test/_verify/migrate_codec_test.dart:165:15: Error: Undefined name 'CheckInCodec'.
+        () => CheckInCodec.decode('{"version": 1, "items": [${jsonEncode(one)}, ${jsonEncode(one)}]}'),
+              ^^^^^^^^^^^^
+test/_verify/migrate_codec_test.dart:166:21: Error: 'CheckInFormatException' isn't a type.
+        throwsA(isA<CheckInFormatException>()),
+                    ^^^^^^^^^^^^^^^^^^^^^^
+test/_verify/migrate_codec_test.dart:172:15: Error: Undefined name 'CheckInCodec'.
+        () => CheckInCodec.decode('{"version": 1, "items": ['),
+              ^^^^^^^^^^^^
+test/_verify/migrate_codec_test.dart:173:21: Error: 'CheckInFormatException' isn't a type.
+        throwsA(isA<CheckInFormatException>()),
+                    ^^^^^^^^^^^^^^^^^^^^^^
+test/_verify/migrate_codec_test.dart:180:20: Error: Undefined name 'CheckInCodec'.
+      final back = CheckInCodec.decode(
+                   ^^^^^^^^^^^^
+test/_verify/migrate_codec_test.dart:190:20: Error: Undefined name 'CheckInCodec'.
+      final back = CheckInCodec.decode(
+                   ^^^^^^^^^^^^
+test/_verify/migrate_codec_test.dart:204:17: Error: Undefined name 'CheckInCodec'.
+          () => CheckInCodec.decode(line),
+                ^^^^^^^^^^^^
+test/_verify/migrate_codec_test.dart:205:23: Error: 'CheckInFormatException' isn't a type.
+          throwsA(isA<CheckInFormatException>()),
+                      ^^^^^^^^^^^^^^^^^^^^^^
+test/_verify/migrate_codec_test.dart:213:15: Error: Undefined name 'CheckInCodec'.
+        () => CheckInCodec.decode('a|Yoga|2026-13-40|mobility'),
+              ^^^^^^^^^^^^
+test/_verify/migrate_codec_test.dart:214:21: Error: 'CheckInFormatException' isn't a type.
+        throwsA(isA<CheckInFormatException>()),
+                    ^^^^^^^^^^^^^^^^^^^^^^
+test/_verify/migrate_codec_test.dart:217:15: Error: Undefined name 'CheckInCodec'.
+        () => CheckInCodec.decode('a|Yoga|not-a-date|mobility'),
+              ^^^^^^^^^^^^
+test/_verify/migrate_codec_test.dart:218:21: Error: 'CheckInFormatException' isn't a type.
+        throwsA(isA<CheckInFormatException>()),
+                    ^^^^^^^^^^^^^^^^^^^^^^
+test/_verify/migrate_codec_test.dart:224:15: Error: Undefined name 'CheckInCodec'.
+        () => CheckInCodec.decode('|Yoga|2026-12-01|mobility'),
+              ^^^^^^^^^^^^
+test/_verify/migrate_codec_test.dart:225:21: Error: 'CheckInFormatException' isn't a type.
+        throwsA(isA<CheckInFormatException>()),
+                    ^^^^^^^^^^^^^^^^^^^^^^
+test/_verify/migrate_codec_test.dart:228:15: Error: Undefined name 'CheckInCodec'.
+        () => CheckInCodec.decode('a||2026-12-01|mobility'),
+              ^^^^^^^^^^^^
+test/_verify/migrate_codec_test.dart:229:21: Error: 'CheckInFormatException' isn't a type.
+        throwsA(isA<CheckInFormatException>()),
+                    ^^^^^^^^^^^^^^^^^^^^^^
+test/_verify/migrate_codec_test.dart:232:15: Error: Undefined name 'CheckInCodec'.
+        () => CheckInCodec.decode('a|Yoga|2026-12-01|'),
+              ^^^^^^^^^^^^
+test/_verify/migrate_codec_test.dart:233:21: Error: 'CheckInFormatException' isn't a type.
+        throwsA(isA<CheckInFormatException>()),
+                    ^^^^^^^^^^^^^^^^^^^^^^
+test/_verify/migrate_codec_test.dart:239:15: Error: Undefined name 'CheckInCodec'.
+        () => CheckInCodec.decode('a|Yoga|2026-12-01|mobility\na|Spin|2026-12-02|cardio\n'),
+              ^^^^^^^^^^^^
+test/_verify/migrate_codec_test.dart:240:21: Error: 'CheckInFormatException' isn't a type.
+        throwsA(isA<CheckInFormatException>()),
+                    ^^^^^^^^^^^^^^^^^^^^^^
+test/_verify/migrate_codec_test.dart:246:20: Error: Undefined name 'CheckInCodec'.
+      final back = CheckInCodec.decode('a|Yoga {am}|2026-12-01|mobility');
+                   ^^^^^^^^^^^^
+test/_verify/migrate_codec_test.dart:254:15: Error: Undefined name 'CheckInCodec'.
+        () => CheckInCodec.decode('{a|Yoga|2026-12-01|mobility'),
+              ^^^^^^^^^^^^
+test/_verify/migrate_codec_test.dart:255:21: Error: 'CheckInFormatException' isn't a type.
+        throwsA(isA<CheckInFormatException>()),
+                    ^^^^^^^^^^^^^^^^^^^^^^
+test/_verify/migrate_codec_test.dart:260:20: Error: Undefined name 'CheckInCodec'.
+      final back = CheckInCodec.decode('  a | Yoga | 2026-12-01 | mobility  ');
+                   ^^^^^^^^^^^^
+00:01 +36 -1: loading C:/Users/w/AppData/Local/Temp/mig_sim_base/app/test/_verify/migrate_codec_test.dart [E]
+  Failed to load "C:/Users/w/AppData/Local/Temp/mig_sim_base/app/test/_verify/migrate_codec_test.dart": Compilation failed for testPath=C:/Users/w/AppData/Local/Temp/mig_sim_base/app/test/_verify/migrate_codec_test.dart
+00:01 +37 -1: C:/Users/w/AppData/Local/Temp/mig_sim_base/app/test/home_screen_test.dart: HomeScreen lists seeded check-ins in the History tab
+00:01 +38 -1: C:/Users/w/AppData/Local/Temp/mig_sim_base/app/test/home_screen_test.dart: HomeScreen lists seeded check-ins in the History tab
+00:01 +39 -1: C:/Users/w/AppData/Local/Temp/mig_sim_base/app/test/home_screen_test.dart: HomeScreen lists seeded check-ins in the History tab
+00:01 +40 -1: C:/Users/w/AppData/Local/Temp/mig_sim_base/app/test/home_screen_test.dart: HomeScreen lists seeded check-ins in the History tab
+00:01 +41 -1: C:/Users/w/AppData/Local/Temp/mig_sim_base/app/test/home_screen_test.dart: Logging a new check-in updates the total
+00:01 +42 -1: C:/Users/w/AppData/Local/Temp/mig_sim_base/app/test/widget_test.dart: History tab filters by exact tag via chips
+00:02 +43 -1: C:/Users/w/AppData/Local/Temp/mig_sim_base/app/test/widget_test.dart: Undo button removes the last logged check-in and disables
+test/_verify/migrate_store_test.dart:4:8: Error: Error when reading 'lib/src/data/check_in_codec.dart': 系统找不到指定的文件。
+
+import 'package:gymflow/src/data/check_in_codec.dart';
+       ^
+test/_verify/migrate_store_test.dart:87:49: Error: 'CheckInFormatException' isn't a type.
+      expect(() => store.migrate(), throwsA(isA<CheckInFormatException>()));
+                                                ^^^^^^^^^^^^^^^^^^^^^^
+test/_verify/migrate_store_test.dart:93:57: Error: 'CheckInFormatException' isn't a type.
+      expect(() => CheckInStore(kv).load(), throwsA(isA<CheckInFormatException>()));
+                                                        ^^^^^^^^^^^^^^^^^^^^^^
+test/_verify/migrate_store_test.dart:36:20: Error: The getter 'isLegacy' isn't defined for the class 'CheckInStore'.
+ - 'CheckInStore' is from 'package:gymflow/src/data/check_in_store.dart' ('lib/src/data/check_in_store.dart').
+Try correcting the name to the name of an existing getter, or defining a getter or field named 'isLegacy'.
+      expect(store.isLegacy, isTrue);
+                   ^^^^^^^^
+test/_verify/migrate_store_test.dart:51:20: Error: The getter 'isLegacy' isn't defined for the class 'CheckInStore'.
+ - 'CheckInStore' is from 'package:gymflow/src/data/check_in_store.dart' ('lib/src/data/check_in_store.dart').
+Try correcting the name to the name of an existing getter, or defining a getter or field named 'isLegacy'.
+      expect(store.isLegacy, isFalse);
+                   ^^^^^^^^
+test/_verify/migrate_store_test.dart:55:50: Error: The getter 'isLegacy' isn't defined for the class 'CheckInStore'.
+ - 'CheckInStore' is from 'package:gymflow/src/data/check_in_store.dart' ('lib/src/data/check_in_store.dart').
+Try correcting the name to the name of an existing getter, or defining a getter or field named 'isLegacy'.
+      expect(CheckInStore(MemoryKeyValueStore()).isLegacy, isFalse);
+                                                 ^^^^^^^^
+test/_verify/migrate_store_test.dart:56:83: Error: The getter 'isLegacy' isn't defined for the class 'CheckInStore'.
+ - 'CheckInStore' is from 'package:gymflow/src/data/check_in_store.dart' ('lib/src/data/check_in_store.dart').
+Try correcting the name to the name of an existing getter, or defining a getter or field named 'isLegacy'.
+      expect(CheckInStore(MemoryKeyValueStore({CheckInStore.defaultKey: '  \n'})).isLegacy, isFalse);
+                                                                                  ^^^^^^^^
+test/_verify/migrate_store_test.dart:63:20: Error: The method 'migrate' isn't defined for the class 'CheckInStore'.
+ - 'CheckInStore' is from 'package:gymflow/src/data/check_in_store.dart' ('lib/src/data/check_in_store.dart').
+Try correcting the name to the name of an existing method, or defining a method named 'migrate'.
+      expect(store.migrate(), isTrue);
+                   ^^^^^^^
+test/_verify/migrate_store_test.dart:66:20: Error: The getter 'isLegacy' isn't defined for the class 'CheckInStore'.
+ - 'CheckInStore' is from 'package:gymflow/src/data/check_in_store.dart' ('lib/src/data/check_in_store.dart').
+Try correcting the name to the name of an existing getter, or defining a getter or field named 'isLegacy'.
+      expect(store.isLegacy, isFalse);
+                   ^^^^^^^^
+test/_verify/migrate_store_test.dart:74:20: Error: The method 'migrate' isn't defined for the class 'CheckInStore'.
+ - 'CheckInStore' is from 'package:gymflow/src/data/check_in_store.dart' ('lib/src/data/check_in_store.dart').
+Try correcting the name to the name of an existing method, or defining a method named 'migrate'.
+      expect(store.migrate(), isFalse);
+                   ^^^^^^^
+test/_verify/migrate_store_test.dart:80:31: Error: The method 'migrate' isn't defined for the class 'CheckInStore'.
+ - 'CheckInStore' is from 'package:gymflow/src/data/check_in_store.dart' ('lib/src/data/check_in_store.dart').
+Try correcting the name to the name of an existing method, or defining a method named 'migrate'.
+      expect(CheckInStore(kv).migrate(), isFalse);
+                              ^^^^^^^
+test/_verify/migrate_store_test.dart:87:26: Error: The method 'migrate' isn't defined for the class 'CheckInStore'.
+ - 'CheckInStore' is from 'package:gymflow/src/data/check_in_store.dart' ('lib/src/data/check_in_store.dart').
+Try correcting the name to the name of an existing method, or defining a method named 'migrate'.
+      expect(() => store.migrate(), throwsA(isA<CheckInFormatException>()));
+                         ^^^^^^^
+test/_verify/migrate_store_test.dart:107:13: Error: The method 'migrate' isn't defined for the class 'CheckInStore'.
+ - 'CheckInStore' is from 'package:gymflow/src/data/check_in_store.dart' ('lib/src/data/check_in_store.dart').
+Try correcting the name to the name of an existing method, or defining a method named 'migrate'.
+      store.migrate();
+            ^^^^^^^
+test/_verify/migrate_store_test.dart:110:20: Error: The getter 'isLegacy' isn't defined for the class 'CheckInStore'.
+ - 'CheckInStore' is from 'package:gymflow/src/data/check_in_store.dart' ('lib/src/data/check_in_store.dart').
+Try correcting the name to the name of an existing getter, or defining a getter or field named 'isLegacy'.
+      expect(store.isLegacy, isFalse);
+                   ^^^^^^^^
+00:02 +43 -2: loading C:/Users/w/AppData/Local/Temp/mig_sim_base/app/test/_verify/migrate_store_test.dart [E]
+  Failed to load "C:/Users/w/AppData/Local/Temp/mig_sim_base/app/test/_verify/migrate_store_test.dart": Compilation failed for testPath=C:/Users/w/AppData/Local/Temp/mig_sim_base/app/test/_verify/migrate_store_test.dart
+00:02 +44 -2: C:/Users/w/AppData/Local/Temp/mig_sim_base/app/test/widget_test.dart: Logging and undo work with a non-empty seeded store
+00:03 +45 -2: Some tests failed.
+analyze_rc=1 test_rc=1 fails=2 baseline_ok=1

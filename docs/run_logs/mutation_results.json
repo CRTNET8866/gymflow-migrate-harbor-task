@@ -1,0 +1,93 @@
+[
+ [
+  "reference migration (expected PASS)",
+  true,
+  0,
+  0,
+  0
+ ],
+ [
+  "initial workspace, migration not done (expected FAIL)",
+  false,
+  1,
+  1,
+  2
+ ],
+ [
+  "version check dropped (expected FAIL)",
+  false,
+  0,
+  1,
+  1
+ ],
+ [
+  "legacy line with the wrong field count is skipped instead of rejected (expected FAIL)",
+  false,
+  0,
+  1,
+  2
+ ],
+ [
+  "JSON is tried first, legacy text with a brace breaks (expected FAIL)",
+  false,
+  0,
+  1,
+  1
+ ],
+ [
+  "load rewrites a legacy snapshot (reading is migrating) (expected FAIL)",
+  false,
+  0,
+  1,
+  2
+ ],
+ [
+  "migrate always returns true (expected FAIL)",
+  false,
+  0,
+  1,
+  2
+ ],
+ [
+  "duplicate ids accepted (expected FAIL)",
+  false,
+  0,
+  1,
+  2
+ ],
+ [
+  "impossible date accepted (DateTime rolls it over) (expected FAIL)",
+  false,
+  0,
+  1,
+  2
+ ],
+ [
+  "time of day kept in the encoded date (expected FAIL)",
+  false,
+  1,
+  1,
+  12
+ ],
+ [
+  "encode reverses the record order (expected FAIL)",
+  false,
+  0,
+  1,
+  7
+ ],
+ [
+  "corrupt legacy text is overwritten by migrate (expected FAIL)",
+  false,
+  0,
+  1,
+  1
+ ],
+ [
+  "legacy decode does not trim fields (expected FAIL)",
+  false,
+  0,
+  1,
+  1
+ ]
+]

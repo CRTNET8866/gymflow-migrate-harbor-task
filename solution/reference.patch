@@ -1,0 +1,318 @@
+diff --git a/lib/src/data/check_in_codec.dart b/lib/src/data/check_in_codec.dart
+new file mode 100644
+index 0000000..4801708
+--- /dev/null
++++ b/lib/src/data/check_in_codec.dart
+@@ -0,0 +1,186 @@
++import 'dart:convert';
++
++import '../models/check_in.dart';
++
++/// Thrown when stored text cannot be read as check-in records.
++class CheckInFormatException implements Exception {
++  CheckInFormatException(this.message);
++
++  final String message;
++
++  @override
++  String toString() => 'CheckInFormatException: $message';
++}
++
++/// Reads and writes the stored check-in text.
++///
++/// The current format is the version 1 JSON envelope. The legacy version 0
++/// text, one record per line as `id|className|yyyy-MM-dd|tag`, is still read
++/// so existing snapshots survive the upgrade.
++class CheckInCodec {
++  /// The stored format written by [encode].
++  static const int formatVersion = 1;
++
++  static final RegExp _dayPattern = RegExp(r'^(\d{4})-(\d{2})-(\d{2})$');
++
++  /// Serialises [items] as the version 1 envelope, keeping their order.
++  ///
++  /// Dates are written as the calendar day `yyyy-MM-dd`; the time of day is
++  /// dropped.
++  static String encode(List<CheckIn> items) {
++    return jsonEncode(<String, Object?>{
++      'version': formatVersion,
++      'items': <Map<String, String>>[
++        for (final item in items)
++          <String, String>{
++            'id': item.id,
++            'className': item.className,
++            'date': _formatDay(item.date),
++            'tag': item.tag,
++          },
++      ],
++    });
++  }
++
++  /// Parses [source], which may be the version 1 envelope or legacy text.
++  ///
++  /// An empty or blank source means "no records". Anything that is neither
++  /// valid version 1 nor valid legacy text throws [CheckInFormatException],
++  /// including a wrong version, a missing field, a malformed or impossible
++  /// date, a line with the wrong number of fields, an empty id/name/tag and a
++  /// duplicate id.
++  static List<CheckIn> decode(String source) {
++    final text = source.trim();
++    if (text.isEmpty) {
++      return <CheckIn>[];
++    }
++    if (text.startsWith('{')) {
++      return _decodeVersion1(text);
++    }
++    return _decodeLegacy(text);
++  }
++
++  static List<CheckIn> _decodeVersion1(String text) {
++    final Object? raw;
++    try {
++      raw = jsonDecode(text);
++    } on FormatException catch (error) {
++      throw CheckInFormatException('not valid JSON: ${error.message}');
++    }
++    if (raw is! Map<String, dynamic>) {
++      throw CheckInFormatException('the envelope must be a JSON object');
++    }
++    final version = raw['version'];
++    if (version is! int) {
++      throw CheckInFormatException('missing or non-integer version');
++    }
++    if (version != formatVersion) {
++      throw CheckInFormatException('unsupported version $version');
++    }
++    final items = raw['items'];
++    if (items is! List) {
++      throw CheckInFormatException('items must be a list');
++    }
++    final result = <CheckIn>[];
++    final seen = <String>{};
++    for (var index = 0; index < items.length; index++) {
++      final entry = items[index];
++      if (entry is! Map<String, dynamic>) {
++        throw CheckInFormatException('item $index must be an object');
++      }
++      result.add(_record(
++        id: _requireString(entry, 'id', index),
++        className: _requireString(entry, 'className', index),
++        date: _requireString(entry, 'date', index),
++        tag: _requireString(entry, 'tag', index),
++        seen: seen,
++        index: index,
++      ));
++    }
++    return result;
++  }
++
++  static List<CheckIn> _decodeLegacy(String text) {
++    final result = <CheckIn>[];
++    final seen = <String>{};
++    final lines = text.split('\n');
++    var index = 0;
++    for (final rawLine in lines) {
++      final line = rawLine.endsWith('\r') ? rawLine.substring(0, rawLine.length - 1) : rawLine;
++      if (line.trim().isEmpty) {
++        continue;
++      }
++      final parts = line.split('|');
++      if (parts.length != 4) {
++        throw CheckInFormatException('legacy line ${index + 1} must have 4 fields, got ${parts.length}');
++      }
++      result.add(_record(
++        id: parts[0].trim(),
++        className: parts[1].trim(),
++        date: parts[2].trim(),
++        tag: parts[3].trim(),
++        seen: seen,
++        index: index,
++      ));
++      index += 1;
++    }
++    return result;
++  }
++
++  static CheckIn _record({
++    required String id,
++    required String className,
++    required String date,
++    required String tag,
++    required Set<String> seen,
++    required int index,
++  }) {
++    if (id.isEmpty) {
++      throw CheckInFormatException('item $index has an empty id');
++    }
++    if (className.isEmpty) {
++      throw CheckInFormatException('item $index has an empty className');
++    }
++    if (tag.isEmpty) {
++      throw CheckInFormatException('item $index has an empty tag');
++    }
++    if (!seen.add(id)) {
++      throw CheckInFormatException('item $index repeats the id "$id"');
++    }
++    return CheckIn(
++      id: id,
++      className: className,
++      date: _parseDay(date, index),
++      tag: tag,
++    );
++  }
++
++  static String _requireString(Map<String, dynamic> entry, String key, int index) {
++    final value = entry[key];
++    if (value is! String) {
++      throw CheckInFormatException('item $index has no string "$key"');
++    }
++    return value;
++  }
++
++  static String _formatDay(DateTime date) {
++    final month = date.month.toString().padLeft(2, '0');
++    final day = date.day.toString().padLeft(2, '0');
++    return '${date.year.toString().padLeft(4, '0')}-$month-$day';
++  }
++
++  static DateTime _parseDay(String text, int index) {
++    final match = _dayPattern.firstMatch(text);
++    if (match == null) {
++      throw CheckInFormatException('item $index has a malformed date "$text"');
++    }
++    final year = int.parse(match.group(1)!);
++    final month = int.parse(match.group(2)!);
++    final day = int.parse(match.group(3)!);
++    final parsed = DateTime(year, month, day);
++    if (parsed.year != year || parsed.month != month || parsed.day != day) {
++      throw CheckInFormatException('item $index has an impossible date "$text"');
++    }
++    return parsed;
++  }
++}
+diff --git a/lib/src/data/check_in_store.dart b/lib/src/data/check_in_store.dart
+index 2941be1..21da5f1 100644
+--- a/lib/src/data/check_in_store.dart
++++ b/lib/src/data/check_in_store.dart
+@@ -1,11 +1,13 @@
+ import '../models/check_in.dart';
++import 'check_in_codec.dart';
+ import 'key_value_store.dart';
+ 
+ /// Stores the check-ins as one text snapshot under [key].
+ ///
+-/// The snapshot is the legacy line format: one record per line as
+-/// `id|className|yyyy-MM-dd|tag`, in stored order. A line that does not have
+-/// exactly four parts, or whose date cannot be read, is skipped on load.
++/// [save] always writes the current version 1 JSON envelope; [load] reads
++/// either that envelope or the legacy version 0 line text, so existing
++/// snapshots keep working. A snapshot that is neither is reported, not
++/// silently dropped.
+ class CheckInStore {
+   CheckInStore(this._store, {this.key = defaultKey});
+ 
+@@ -17,73 +19,48 @@ class CheckInStore {
+   /// True when something has been written under [key].
+   bool get hasSnapshot => _store.read(key) != null;
+ 
+-  /// Loads the stored records; an absent or blank snapshot means no records.
+-  List<CheckIn> load() {
++  /// True when the stored text is not the current envelope (legacy or corrupt).
++  bool get isLegacy {
+     final text = _store.read(key);
+     if (text == null || text.trim().isEmpty) {
+-      return <CheckIn>[];
++      return false;
+     }
+-    final result = <CheckIn>[];
+-    for (final line in text.split('\n')) {
+-      final trimmed = line.trim();
+-      if (trimmed.isEmpty) {
+-        continue;
+-      }
+-      final parts = trimmed.split('|');
+-      if (parts.length != 4) {
+-        continue;
+-      }
+-      final date = _parseDay(parts[2]);
+-      if (date == null) {
+-        continue;
+-      }
+-      result.add(
+-        CheckIn(id: parts[0], className: parts[1], date: date, tag: parts[3]),
+-      );
+-    }
+-    return result;
++    return !text.trimLeft().startsWith('{');
+   }
+ 
+-  /// Writes [items] as the legacy snapshot, in the given order.
++  /// Loads the stored records.
+   ///
+-  /// A class name or tag that contains a `|` or a line break is written as-is,
+-  /// which makes the snapshot unreadable for that record.
+-  void save(List<CheckIn> items) {
+-    final buffer = StringBuffer();
+-    for (final item in items) {
+-      buffer
+-        ..write(item.id)
+-        ..write('|')
+-        ..write(item.className)
+-        ..write('|')
+-        ..write(_formatDay(item.date))
+-        ..write('|')
+-        ..write(item.tag)
+-        ..write('\n');
++  /// An absent or blank snapshot means no records. Legacy text is decoded and
++  /// returned but not rewritten. Anything unreadable throws
++  /// [CheckInFormatException].
++  List<CheckIn> load() {
++    final text = _store.read(key);
++    if (text == null) {
++      return <CheckIn>[];
+     }
+-    _store.write(key, buffer.toString());
++    return CheckInCodec.decode(text);
+   }
+ 
+-  /// Removes the snapshot.
+-  void clear() => _store.delete(key);
+-
+-  static String _formatDay(DateTime date) {
+-    final month = date.month.toString().padLeft(2, '0');
+-    final day = date.day.toString().padLeft(2, '0');
+-    return '${date.year.toString().padLeft(4, '0')}-$month-$day';
++  /// Writes [items] as the current envelope, in the given order.
++  void save(List<CheckIn> items) {
++    _store.write(key, CheckInCodec.encode(items));
+   }
+ 
+-  static DateTime? _parseDay(String text) {
+-    final parts = text.split('-');
+-    if (parts.length != 3) {
+-      return null;
+-    }
+-    final year = int.tryParse(parts[0]);
+-    final month = int.tryParse(parts[1]);
+-    final day = int.tryParse(parts[2]);
+-    if (year == null || month == null || day == null) {
+-      return null;
++  /// Rewrites a legacy snapshot as the current envelope.
++  ///
++  /// Returns true when a legacy snapshot was found and rewritten, false when
++  /// there is nothing to migrate or the snapshot is already current. A
++  /// corrupt legacy snapshot throws [CheckInFormatException] and is left as it
++  /// was.
++  bool migrate() {
++    if (!isLegacy) {
++      return false;
+     }
+-    return DateTime(year, month, day);
++    final items = load();
++    _store.write(key, CheckInCodec.encode(items));
++    return true;
+   }
++
++  /// Removes the snapshot.
++  void clear() => _store.delete(key);
+ }
