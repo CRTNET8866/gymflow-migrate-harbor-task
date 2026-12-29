@@ -1,4 +1,4 @@
-# GymFlow — migrate the attendance storage to a versioned JSON format
+﻿# GymFlow — migrate the attendance storage to a versioned JSON format
 
 You are the engineer on **GymFlow**, a Flutter gym-class attendance app in
 `/app`. The app is feature complete (check-in form, undo, tag-filtered History,

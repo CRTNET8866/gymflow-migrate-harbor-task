@@ -1,4 +1,4 @@
-# Changelog
+﻿# Changelog
 
 ## 2026-12-29 — v1.0 storage-migration task package
 
@@ -17,7 +17,7 @@
 - Reference: `solution/reference.patch` (10580 B) adds `check_in_codec.dart`
   and rewrites `check_in_store.dart`.
 - Verifier: SHA-256 guard over **ten** shipped test files, `flutter analyze
-  --fatal-infos`, 45 baseline tests, plus 2 case files (36 new tests; 81 total
+  --fatal-infos`, 45 baseline tests, plus 2 case files (38 new tests; 83 total
   on the reference). Reward written once.
 - Mutation matrix: `tests/run_mutations.py` — version check dropped, legacy
   lines skipped instead of rejected, JSON tried before the brace test, load

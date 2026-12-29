@@ -1,4 +1,4 @@
-# GymFlow — Harbor task package (Flutter storage migration)
+﻿# GymFlow — Harbor task package (Flutter storage migration)
 
 A complete, offline, deterministically verifiable benchmark task for the
 ClawHunt brief **"B5 重构迁移·Flutter 移动端·困难·#09890"** (problem 18903).
@@ -11,7 +11,7 @@ ClawHunt brief **"B5 重构迁移·Flutter 移动端·困难·#09890"** (problem
 | 任务说明 | `instruction.md` (migration spec + exact required API) |
 | 初始 workspace | `environment/app/` — feature-complete GymFlow + legacy `CheckInStore`, 45 passing tests, `flutter analyze --fatal-infos` clean |
 | 参考解 | `solution/reference.patch` + `solution/solve.sh` |
-| verifier | `tests/test.sh` + `tests/cases/*.dart` (36 new tests; 81 total with the 45 baseline) |
+| verifier | `tests/test.sh` + `tests/cases/*.dart` (38 new tests; 83 total with the 45 baseline) |
 | 独立复核 | `tests/test_review.md` |
 | 来源与授权 | `docs/provenance.md`, `docs/licenses.md` |
 | 实跑日志 / 变异 / 截图 | `docs/run_logs/`, `tests/run_mutations.py`, `docs/screenshots/` |
@@ -42,7 +42,7 @@ lines. Migrate it:
 ## Verified locally (Windows, Flutter 3.27.3, Dart 3.6.1)
 
 - Baseline: `analyze_rc=1`, 2 failing cases, `reward=0.0`.
-- Reference: `analyze_rc=0`, `test_rc=0`, `+81: All tests passed!`, `reward=1.0`.
+- Reference: `analyze_rc=0`, `test_rc=0`, `+83: All tests passed!`, `reward=1.0`.
 - Mutation matrix (12 mutants, `docs/run_logs/mutation_results.json`): version
   check dropped, legacy lines skipped, JSON tried first, `load` rewrites,
   `migrate` always true, duplicate ids allowed, impossible date accepted, time
@@ -57,7 +57,7 @@ bash tests/test.sh    # GYMFLOW_ROOT=/app GYMFLOW_CASES_DIR=/tests/cases GYMFLOW
 
 1. SHA-256 of the ten shipped test files (any change → `baseline_ok=0`).
 2. `flutter analyze --fatal-infos`.
-3. `flutter test --reporter expanded` over the 45 baseline + 36 new cases.
+3. `flutter test --reporter expanded` over the 45 baseline + 38 new cases.
 4. One `reward.txt` / `reward.json` write; `ENV_ERROR` and no score if the
    workspace is missing.
 

@@ -1,4 +1,4 @@
-# Test review (independent engineer checklist) — storage-migration task
+﻿# Test review (independent engineer checklist) — storage-migration task
 
 Reviewer: WorkBuddy Agent (task author), checked against the customer brief's
 acceptance criteria. Date: 2026-12-29.
@@ -8,7 +8,7 @@ acceptance criteria. Date: 2026-12-29.
 | 1 | Is the required API named so the cases compile? | PASS | `instruction.md` gives the exact `CheckInFormatException`, `CheckInCodec.formatVersion/encode/decode` signatures and the two new `CheckInStore` members (`isLegacy`, `migrate`). |
 | 2 | Are the format rules unambiguous and graded? | PASS | Envelope shape, zero-padded `yyyy-MM-dd`, time dropped, order, empty list, brace-based format selection, version strictness, field typing, impossible dates, empty fields, duplicate ids — each has at least one case. |
 | 3 | Does the baseline fail until the migration is done? | PASS | Untouched workspace: `analyze_rc=1`, 2 failing cases (`CheckInCodec` missing), `reward=0.0`. |
-| 4 | Does the reference pass everything? | PASS | `reward=1.0`, `analyze_rc=0`, `test_rc=0`, `+81: All tests passed!`. |
+| 4 | Does the reference pass everything? | PASS | `reward=1.0`, `analyze_rc=0`, `test_rc=0`, `+83: All tests passed!`. |
 | 5 | Do incomplete or gaming changes fail? | PASS | 12 mutants, all caught (`docs/run_logs/mutation_results.json`). |
 | 6 | Is the "legacy is selected by the brace" rule actually detectable? | PASS | Found during review: the first case (`a|Yoga {am}|...`) passed a try-JSON-first implementation. Added `{a|Yoga|2026-12-01|mobility` which has four legacy fields but a leading brace, so a try-JSON-first implementation decodes it as legacy and fails. |
 | 7 | Is the "no rewrite on load" rule actually detectable? | PASS | A mutant that rewrites inside `load` fails `load does not rewrite a legacy snapshot` and `isLegacy`; `migrate is a no-op` also catches it. |
